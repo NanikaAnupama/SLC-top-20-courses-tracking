@@ -1,0 +1,27 @@
+# Secrets — NEVER commit
+.streamlit/secrets.toml
+*.pem
+*.key
+service-account*.json
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit runtime
+.streamlit/cache/
+streamlit.log
